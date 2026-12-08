@@ -1,3 +1,5 @@
+Updating, an entire new app: "Hydrogen" (v3) will be released soon.
+
 # darNotes
 
 A fast, local-first study notebook for macOS. Everything lives on your Mac as plain Markdown files.
