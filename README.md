@@ -100,3 +100,5 @@ Already installed? Use **darNotes ▸ Check for Updates…** to update in place.
 All Rights Reserved. This repository distributes compiled releases only; the source code is closed source.
 
 Built by Darren Ng (yuma たなか). Found a bug or have a feature you'd like added? Email **darrenng@3-shot.com**.
+
+Creater LinkedIn: https://www.linkedin.com/in/darren6251/
