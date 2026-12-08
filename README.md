@@ -19,6 +19,16 @@ A fast, native, offline-first study workspace for macOS. Your notes and academic
 - **Contextual Feature Tips:** Non-intrusive native macOS popovers appear next to controls the first time you use them (replay anytime via `?` or **Help ▸ Show Feature Tips Again**).
 
 [Full v3.0.0 release notes →](https://github.com/darren6251/hydrogen/releases/latest)
+## Why "Hydrogen" (and what happened to darNotes)?
+
+**darNotes** started as a quick personal notebook I named after myself in about five seconds. Then it accidentally grew an academic calendar, offline OCR, an agentic AI with live tools, and a built-in Python runner—at which point calling it "darNotes" felt like naming a spaceship "Darren’s Bicycle." 
+
+"cannot, no no no, need to be better and more W"
+
+So welcome to **Hydrogen** (element #1):
+- **Lightest element in the universe** — just like this app on your Mac’s CPU, RAM, and battery. 
+- **Simple on the outside, ridiculously high energy inside** — plain Markdown files on disk, serious study power when you need it.
+- **Zero painful migration** — your existing darNotes folder, notes, subjects, backups, and `darnotes://` links all carry over automatically.
 
 ---
 
