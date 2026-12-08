@@ -101,4 +101,4 @@ All Rights Reserved. This repository distributes compiled releases only; the sou
 
 Built by Darren Ng (yuma たなか). Found a bug or have a feature you'd like added? Email **darrenng@3-shot.com**.
 
-Creater LinkedIn: https://www.linkedin.com/in/darren6251/
+Creater LinkedIn:[https://hk.linkedin.com/in/darren6251)](https://hk.linkedin.com/in/darren6251)
