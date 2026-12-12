@@ -34,6 +34,14 @@ So welcome to **Hydrogen** (element #1):
 - **Simple on the outside, ridiculously high energy inside:** plain Markdown files on disk, serious study power when you need it.
 - **Zero painful migration:** your existing darNotes folder, notes, subjects, backups, and `darnotes://` links all carry over automatically.
 
+**LOW CPU USAGE:**
+<img width="977" height="84" alt="Screenshot 2026-12-12 at 3 15 31 PM" src="https://github.com/user-attachments/assets/db9f8555-8abe-4c74-a65a-0cee61f14869" />
+
+
+**LOW RAM USAGE:**
+
+<img width="649" height="115" alt="Screenshot 2026-12-12 at 3 16 51 PM" src="https://github.com/user-attachments/assets/ab9c8a0c-5de1-40b8-8853-2f8e7ae8cc08" />
+
 ---
 
 ## Features
