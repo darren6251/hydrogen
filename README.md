@@ -1,26 +1,30 @@
-# <img width="104" height="36" alt="Screenshot 2026-12-10 at 7 09 31 PM" src="https://github.com/user-attachments/assets/64c48b80-5a1e-4ffb-869c-b35fafbc6b1a" /> Hydrogen 
+# <img width="104" height="36" alt="Screenshot 2026-12-10 at 7 09 31 PM" src="https://github.com/user-attachments/assets/64c48b80-5a1e-4ffb-869c-b35fafbc6b1a" /> Hydrogen
+
+**Website & live demo:** [hydrogen.3-shot.com](https://hydrogen.3-shot.com/) · **[Download the latest release](https://github.com/darren6251/hydrogen/releases/latest)** · **[Privacy Policy](https://hydrogen.3-shot.com/privacy-policy)**
 
 A fast, native, offline-first study workspace for macOS. Your notes and academic schedule live right on your Mac as plain Markdown files.
 
-> **Latest version:** v3.3.0 · **Platform:** macOS (Apple Silicon / Universal)
-> **[Download the latest release](https://github.com/darren6251/hydrogen/releases/latest)**
+> **Latest version:** v3.4.0 · **Platform:** macOS 14.0+ (Apple silicon, M-series)
+> **[Download v3.4.0](https://github.com/darren6251/hydrogen/releases/latest)** · **[Try the live demo](https://hydrogen.3-shot.com/)**
 >
-> *Upgrading from darNotes v2 or Hydrogen v3.0? Hydrogen v3.3 is a seamless in-place upgrade: your existing notes, subjects, `Schedule.md`, backups, and `darnotes://` links carry over automatically.*
+> *Upgrading from darNotes v2 or Hydrogen v3.0–v3.3? Hydrogen v3.4 is an in-place upgrade: your existing notes, subjects, `Schedule.md`, backups, Groq API key, and `darnotes://` links carry over automatically. On first sync connect, any older root `_images/` folder is automatically backed up to `_images-backup-<timestamp>/` before images are organized per subject.*
 
 **Built for macOS, light on your battery:** low CPU and memory use, built with Apple’s native frameworks (`SwiftUI`, `AppKit`, `PDFKit`, `Vision`, `JavaScriptCore`, `UserNotifications`), and 100% usable offline. The internet is only used for optional extras like cloud AI, one-click standalone Python, and update checks.
 
 ---
 
-## What’s New in Hydrogen v3.3.0
+## What’s New in Hydrogen v3.4.0
 
-- **Living Study Desk (Home):** A calm, habit-driven home screen featuring **Pick up where you stopped** (with the exact sentence at your cursor + one-click **Resume · 25 min focus**), **Next Up** exam/class countdowns linked to real subjects, **Today’s Loop** micro-goals, a **Momentum** focus ring & 14-day chart, and ruled-paper **Subject Notebooks** with Fresh/Cooling/Cold recency states and weekly study goals.
-- **Sidebar-Free Workspace & Drag-to-Split Dual Panes:** Removed the legacy sidebar in favor of a clickable **same-subject breadcrumb**, an upgraded Quick Switcher (`⌘K` / `⌘O` with `#Tags`, `Pinned`, `Trash`, and `Commands`), and **drag-to-split** side-by-side notes with resizable panes, outline jump, highlighting, in-place editing, and **Both-notes AI scope**.
-- **Complete Snapshot Backups (`Backups & Restore`):** LZFSE-compressed snapshots every 5 minutes while you work, capturing notes, trash, subjects, schedule, tasks, scores and the activity log (and keeping every picture they use). Supports exact full restores (with an automatic **"Before restore"** undo snapshot) and single-note recovery.
-- **Rock-Solid Multi-Mac Folder Sync:** Deleted notes, subjects and tasks stay deleted (no more zombies), files stay where you place them, renames wait until you pause typing, and edit conflicts are preserved in version history.
-- **Statistics:** A full Study Statistics tab with study time per day by subject, a 16-week activity heatmap, weekly goal progress, and practice scores next to the time invested.
-- **Context-Aware Hydrogen AI & Unified Settings:** 3 adaptive action chips + a `More ▾` menu tailored to your current screen or note type, plus a unified macOS-style Settings window (`General`, `Appearance`, `AI`, `Sync`, `About`).
+- **Subject Years & Semesters:** Group subjects by term (such as `2026 Sem 1`, `2026 Sem 2`, or any custom label), filter them on the Study Desk, and sync them into `<Semester>/<Subject>/` Finder folders. Moving an existing subject to a new semester asks before moving its folder and keeps its images linked.
+- **Safer Per-Subject Image Storage:** Synced images now live inside each subject’s own `_images/` folder (plus `Unsorted/_images/` and `_trash/_images/`). Moving a note across subjects, folders, or trash automatically updates its relative image links, with a safety backup (`_images-backup-<timestamp>/`) created on first migration and safe decoding for PNG, GIF, WebP, and HEIC images.
+- **Multiple Cloud AI Providers & Live Markdown:** Cloud mode now supports **Groq**, **OpenAI**, **OpenRouter**, **DeepSeek**, **Google Gemini**, and **Custom** OpenAI-compatible endpoints—each stored in its own macOS Keychain entry (existing Groq keys carry over automatically). Streaming AI replies now render formatted Markdown and math live as tokens arrive.
+- **AI Tool Confirmations & Safer Code Execution:** Destructive or code-running tools (`delete_schedule_event`, `delete_task`, `organize_notes`, `run_python`) pause for your approval (**Run Selected**, **Run All**, or **Skip**), including for pasted `<tool_call>` blocks. Python runs in an isolated temporary folder with a stripped environment (no API keys or tokens) and a hard timeout, JavaScript runs in macOS’s `jsc` helper subprocess when available, and standalone Python downloads verify SHA-256 checksums.
+- **Trackpad Pinch-to-Zoom:** Zoom notes smoothly between 70% and 200% with trackpad pinch gestures, `⌘=` / `⌘-` / `⇧⌘0` (keeping `⌘0` for Library), or click the percentage pill in the status bar to reset to 100%.
+- **Finder-Like Drag-and-Drop:** Clearer highlights, drop feedback, and target labels when dragging notes onto subjects, type tabs, type sections, folders, and the breadcrumb bar (including dragging a note back out of a folder), plus dropping PDF or Word files straight onto a folder—while keeping drag-to-split intact.
+- **Smoother Apple-Style Animations:** Shared spring transitions that respect macOS **Reduce Motion**, sliding highlights across tabs and filters, animated hover and drag-and-drop feedback, directional setup-guide steps, gliding folder/dialog transitions, and subtle rolling numbers—with zero idle background loops.
+- **First-Time Setup Guide, Keychain Notice & Privacy Policy:** Added an optional 4-step walkthrough for brand-new notebooks (also in **Settings → General** and **Help → Run Setup Guide…**), a clear one-time notice before macOS asks for Keychain access (Local and Copy & Paste users are no longer prompted on launch), and a full offline-ready [Privacy Policy](https://hydrogen.3-shot.com/privacy-policy) linked from the initial folder screen, **Settings → About**, **Help**, Home footer, and setup guide.
 
-[Full v3.3.0 release notes →](https://github.com/darren6251/hydrogen/releases/latest)
+[Full v3.4.0 release notes →](https://github.com/darren6251/hydrogen/releases/latest)
 
 ## Why "Hydrogen" (and what happened to darNotes)?
 
@@ -37,7 +41,6 @@ So welcome to **Hydrogen** (element #1):
 **LOW CPU USAGE:**
 <img width="977" height="84" alt="Screenshot 2026-12-12 at 3 15 31 PM" src="https://github.com/user-attachments/assets/db9f8555-8abe-4c74-a65a-0cee61f14869" />
 
-
 **LOW RAM USAGE:**
 
 <img width="649" height="115" alt="Screenshot 2026-12-12 at 3 16 51 PM" src="https://github.com/user-attachments/assets/ab9c8a0c-5de1-40b8-8853-2f8e7ae8cc08" />
@@ -48,7 +51,7 @@ So welcome to **Hydrogen** (element #1):
 
 ### Living Study Desk & Academic Schedule
 
-- **Two-Way `Schedule.md` Sync:** Your calendar (classes, exams and deadlines) is stored in human-readable Markdown right inside your notebook folder:
+- **Two-Way `Schedule.md` Sync:** Your calendar (classes, exams, and deadlines) is stored in human-readable Markdown right inside your notebook folder:
 
   ```markdown
   # Schedule
@@ -60,14 +63,14 @@ So welcome to **Hydrogen** (element #1):
   ```
 
 - **Study Desk Overview:** See your **Next Up** exam or class countdown, **Pick up where you stopped** with a one-click Pomodoro resume, **Today’s Loop** tasks with course-code auto-tagging, the **Momentum** daily focus goal ring, and your **Where you left off** activity log.
-- **Smart Offline Quick-Add & `.ics` Import:** Type natural-language events and tasks offline (powered by macOS `NSDataDetector`) or import your university `.ics` timetable in one click.
-- **10:30 PM Night-Before Reminders:** Optional native macOS notifications the evening before any day with classes or deadlines, with zero background polling.
+- **Smart Offline Quick-Add & `.ics` Import:** Type natural-language events and tasks offline (powered by macOS `NSDataDetector`) or import your university `.ics` timetable with case-preserved time zones and recurring rule (`RRULE`) expansion.
+- **10:30 PM Night-Before Reminders:** Optional native macOS notifications covering the next 30 days of classes or deadlines, with zero background polling.
 
 ### Organized for Studying
 
-- **Active Subject Notebooks:** Group notes by course/subject, structured into **Lectures**, **Tutorials**, **Practice**, and **Other**, plus custom subfolders, with weekly study-hour goals, practice score trends, exam/due badges, and Fresh/Cooling/Cold recency indicators.
-- **Browser-Style Note Tabs & Same-Subject Breadcrumb:** Open multiple notes in tabs (`⌘1`–`⌘9`, `⌘T`, `⌘W`) that remember their own view mode and scroll position, or switch between sibling notes in the current subject directly from the editor header.
-- **Drag-to-Split Dual Panes (`⌘\`):** Drag any tab or recent note onto the left or right half of the editor (or the **Split Study** drop zone) to compare two notes side by side with a resizable divider, heading outline jump, highlighting, in-place editing, and flip sides.
+- **Semesters & Active Subject Notebooks:** Group subjects by year/semester, filter by term on Home, and structure notes into **Lectures**, **Tutorials**, **Practice**, and **Other** plus custom subfolders—complete with weekly study-hour goals, practice score trends, exam/due badges, and Fresh/Cooling/Cold recency indicators.
+- **Browser-Style Note Tabs & Same-Subject Breadcrumb:** Open multiple notes in tabs (`⌘1`–`⌘9`, `⌘T`, `⌘W`) that remember their own view mode and scroll position, or jump between sibling notes in the current subject from the editor header.
+- **Drag-to-Split Dual Panes & Finder-Like Drag-and-Drop (`⌘\`):** Drag notes directly onto subjects, type tabs, type sections, folders, or the breadcrumb bar to organize them—or drag any tab/recent note onto the left or right half of the editor to compare two notes side by side with a resizable divider, outline jump, highlighting, and flip sides.
 
 ### Flexible Markdown Editor & Document Workflow
 
@@ -75,21 +78,21 @@ So welcome to **Hydrogen** (element #1):
   - **Edit (`⌥⌘1`):** Clean, formatted Google Docs–style writing with inline tables, checkboxes, and hidden Markdown syntax.
   - **Split (`⌥⌘2`):** Side-by-side raw Markdown and live preview with linked scrolling, a draggable reading line, and word selection mirroring.
   - **Preview (`⌥⌘3`):** Distraction-free reading (the formatting bar auto-hides) with native text selection, macOS Look Up / Translate, and one-click highlighting.
-- **Rich Study Syntax:** LaTeX math (`$...$` and `$$...$$`), runnable offline Python/JS code blocks (JavaScriptCore built in + a one-click ~18 MB standalone CPython), callouts (`> [!formula]`, `> [!exam]`, collapsible toggles), resizable tables, images, and 5 highlight colors.
-- **Import & Export:** Drag `.pdf` (with on-device Vision OCR on scanned pages) or `.docx` files onto any subject notebook; export notes or Subject Cheat Sheets as Markdown (`.md`), PDF (`.pdf`), or Word (`.docx`).
+- **Rich Study Syntax & Pinch-to-Zoom:** LaTeX math (`$...$` and `$$...$$`), runnable offline Python/JS code blocks (JavaScriptCore / `jsc` + a one-click, SHA-256-verified standalone CPython), callouts (`> [!formula]`, `> [!exam]`, collapsible toggles), resizable tables, per-subject images, 5 highlight colors, and smooth 70%–200% zoom via trackpad pinch or `⌘=` / `⌘-` / `⇧⌘0`.
+- **Import & Export:** Drag `.pdf` (with on-device Vision OCR on scanned pages) or `.docx` files onto any subject notebook or folder; export notes or Subject Cheat Sheets as Markdown (`.md`), PDF (`.pdf`), or Word (`.docx`).
 - **Backups & Folder Sync:** Complete LZFSE-compressed snapshots every 5 minutes while you work (exact full restore, single-note recovery, and automatic "Before restore" undo snapshots), earlier version history (**↩ Back**), and conflict-safe two-way sync with iCloud Drive, Google Drive, Dropbox, or any local folder.
 
 ### Context-Aware Agentic AI & Study Tools
 
-- **Adaptive Quick Actions & Dual-Pane Scope:** Shows 3 context-sensitive chips based on your current screen or note type (plus **More ▾** for all actions), and supports scoping questions to **Both** open notes when studying side by side.
-- **Live In-App Tools:** Let Hydrogen AI plan your week in `Schedule.md`, manage tasks, find which lecture or practice set covers a concept, organize note folders and subjects safely (metadata only, never alters note text), and verify math/code deterministically with offline Python or JavaScriptCore.
-- **Works With Any Setup:** Run against a local model (`mlx_lm.server`), Groq Cloud, or **Copy & Paste** mode (no API key: paste replies from ChatGPT, Gemini, or Claude and Hydrogen executes `<tool_call>` actions locally).
+- **Adaptive Quick Actions & Dual-Pane Scope:** Shows 3 context-sensitive chips based on your current screen or note type (plus **More ▾** for all actions), renders live Markdown and math while streaming, and supports scoping questions to **Both** open notes when studying side by side.
+- **Live In-App Tools (With Approval Cards):** Let Hydrogen AI plan your week in `Schedule.md`, manage tasks, find which lecture or practice set covers a concept, organize note folders and subjects safely, and verify math/code with offline Python or JavaScript—with explicit confirmation before destructive or code-running actions.
+- **Works With Any Setup:** Run locally with `mlx_lm.server`, connect **Groq**, **OpenAI**, **OpenRouter**, **DeepSeek**, **Google Gemini**, or any **Custom** OpenAI-compatible endpoint (API keys stored per provider in macOS Keychain, never plaintext), or use **Copy & Paste** mode with no API key (paste replies from ChatGPT, Gemini, or Claude and review/run `<tool_call>` actions locally).
 - **Local Grammar Check:** Right-click any selection to proofread grammar and spelling using your local model.
 - **Cheat Sheets, Reading Practice & Focus:** Auto-collect formula/exam callouts and `$$` blocks across a subject into an exportable cheat sheet, use side-by-side Reading Practice mode, and track progress with the Pomodoro timer, daily focus goal, study streak, and Study Statistics.
 
 ### Extras
 
-Unified macOS Settings (`General`, `Appearance`, `AI`, `Sync`, `About`), Focus mode (`⇧⌘F`), custom background wallpapers (with quick peek `⇧⌘B`), Light & Dark themes, an optional menu-bar companion dog, and built-in GitHub Release updates.
+Unified macOS Settings (`General`, `Appearance`, `AI`, `Sync`, `About`), Focus mode (`⇧⌘F`), custom background wallpapers (with quick peek `⇧⌘B`), Light & Dark themes, Reduce Motion–aware animations, an optional menu-bar companion dog, and built-in GitHub Release updates.
 
 ---
 
@@ -97,7 +100,7 @@ Unified macOS Settings (`General`, `Appearance`, `AI`, `Sync`, `About`), Focus m
 
 | Shortcut | Action |
 |---|---|
-| `⌘0` / `⌥⌘0` | Study Desk (Home) / Schedule & Tasks |
+| `⌘0` / `⌥⌘0` | Study Desk (Library) / Schedule & Tasks |
 | `⌘N` / `⌘T` | New note / New note tab |
 | `⇧⌘I` | Import PDF or Word (`.docx`) |
 | `⇧⌘E` | Export note as Markdown |
@@ -106,7 +109,8 @@ Unified macOS Settings (`General`, `Appearance`, `AI`, `Sync`, `About`), Focus m
 | `⌘W` / `⌥⇧⌘T` | Close tab / Reopen closed tab |
 | `⌘\` / `⇧⌘\` | Show a tab beside / Flip sides |
 | `⌥⌘1` / `⌥⌘2` / `⌥⌘3` | Edit / Split / Preview |
-| `⌘K` / `⌘O` / `⌘P` | Search & Quick Switcher (`#Tags`, `Pinned`, `Trash`, `>Commands`) |
+| `⌘=` / `⌘-` / `⇧⌘0` | Zoom in / Zoom out / Actual size (or trackpad pinch) |
+| `⌘K` / `⌘O` / `⌘P` | Search / Quick Switcher / Command Palette |
 | `⇧⌘A` / `⇧⌘F` | Toggle Hydrogen AI / Focus mode |
 | `⇧⌘Y` | Study Statistics |
 
@@ -114,21 +118,30 @@ Unified macOS Settings (`General`, `Appearance`, `AI`, `Sync`, `About`), Focus m
 
 ## Installation
 
-1. Go to [Releases](https://github.com/darren6251/hydrogen/releases/latest) and download the latest `.zip` file.
+1. Go to [Releases](https://github.com/darren6251/hydrogen/releases/latest) (or visit [hydrogen.3-shot.com](https://hydrogen.3-shot.com/)) and download the latest `.zip` file.
 2. Unzip it and drag **Hydrogen.app** into your **Applications** folder.
 3. On first launch, if macOS shows an "unidentified developer" warning, right-click **Hydrogen.app → Open** (or allow it in **System Settings → Privacy & Security**).
-4. Pick a folder to store your notebook (or pick your existing darNotes folder), and you’re ready to go.
+
+<img width="746" height="320" alt="Screenshot 2026-12-01 at 6 17 36 PM" src="https://github.com/user-attachments/assets/38df2f72-35b0-483a-a7ef-9613ba39a84a" />
+
+5. Pick a folder to store your notebook (or pick your existing darNotes/Hydrogen folder), follow the optional 4-step setup guide if starting fresh, and you’re ready to go.
 
 Already installed? Use **Hydrogen ▸ Check for Updates…** to update in place.
 
 ---
 
-## License & Contact
+## License, Privacy & Contact
 
 **All Rights Reserved.** This repository distributes compiled releases only; the source code is closed source.
 
+Read how Hydrogen handles your local files and optional AI features in our [Privacy Policy](https://hydrogen.3-shot.com/privacy-policy).
+
 Built by **Darren Ng** (yuma 田中). Found a bug or have a feature request?
 
+- **Website:** [hydrogen.3-shot.com](https://hydrogen.3-shot.com/)
+- **Privacy & Contact:** [hydrogen.3-shot.com/privacy-policy#contact](https://hydrogen.3-shot.com/privacy-policy#contact)
 - **Email:** [darrenng@3-shot.com](mailto:darrenng@3-shot.com)
 - **GitHub:** [github.com/darren6251/hydrogen](https://github.com/darren6251/hydrogen)
 - **LinkedIn:** [hk.linkedin.com/in/darren6251](https://hk.linkedin.com/in/darren6251)
+
+
